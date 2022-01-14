@@ -1,0 +1,1 @@
+Armado de la instancia EC2
