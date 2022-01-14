@@ -40,3 +40,23 @@ Reiniar el servicio de Jenkins
 ```
 voclabs:~/repoROunir/todo-list-aws.wiki (master) $ sudo systemctl start jenkins
 ```
+![Login Jenkins](https://github.com/silviaalejandra/todo-list-aws/wiki/images/Jenkins01.jpg)
+
+
+## Portainer
+
+Siguiendo los pasos de la [guía de instalación](https://docs.portainer.io/v/ce-2.9/start/install/server/docker/linux), se crea el volumen previo a la instalacion
+```
+docker volume create portainer_data
+```
+Luego, se baja e instala el contendor
+```
+docker run -d -p 8000:8000 -p 9443:9443 --name portainer \
+    --restart=always \
+    -v /var/run/docker.sock:/var/run/docker.sock \
+    -v portainer_data:/data \
+    cr.portainer.io/portainer/portainer-ce:2.9.3
+```
+Por defecto la herramienta genera un certificado autofirmado para publicar en puerto seguro 9443. Utilizaremos este mismo para el uso de la herramienta.
+
+![Vista de Dashboard Portainer](https://github.com/silviaalejandra/todo-list-aws/wiki/images/Portainer01.jpg)
