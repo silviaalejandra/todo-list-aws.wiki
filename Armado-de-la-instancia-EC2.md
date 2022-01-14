@@ -1,6 +1,6 @@
-## Armado de la instancia EC2
+# Armado de la instancia EC2
 
-# Grupo de seguridad
+## Grupo de seguridad
 Se realizó la apertura de puertos adicionales a los sugeridos para dar soporte a las aplicaciones de la práctica y aplicaciones iniciales.
 
 |Puerto                |Aplicación                                                    |
