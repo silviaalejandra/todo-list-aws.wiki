@@ -16,5 +16,8 @@ Creacion de los S3 para el despliegue de los entornos y cambios realizados en la
 Instalacion de la base de datos DynamoDB local. Creacion de una base. Compilacion y ejecucion de los servicios.
 Pruebas de GET y POST sobre los mismos.
 
-[Deploy dev sobre AWS](https://github.com/silviaalejandra/todo-list-aws/wiki/deployManual/)
+[Deploy dev sobre AWS](https://github.com/silviaalejandra/todo-list-aws/wiki/deployManual/) 
 Ejecucion del deploy sobre AWS desde línea de comandos de forma manual.
+
+[Deploy stanging sobre AWS](https://github.com/silviaalejandra/todo-list-aws/wiki/DeployStage/)
+Ejecucion del deploy sobre AWS desde Jenkins. Ambiente Staging.
