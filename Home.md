@@ -10,3 +10,8 @@ Documentación de cambios en la creación de la instancia EC2 respecto de la sug
 [Instalacion de Jenkins y Portainer](https://github.com/silviaalejandra/todo-list-aws/wiki/InstalacionJenkins/)
 
 Documentacion de cambios en los pasos de instalacion de las herramientas.
+
+[Creacion buckets S3](https://github.com/silviaalejandra/todo-list-aws/wiki/CreacionBuckets/)
+
+Creacion de los S3 para el despliegue de los entornos y cambios realizados en la documentacion para el uso de los mismos.
+
