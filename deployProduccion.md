@@ -19,4 +19,19 @@ Solo ejecuta en rama master para seguridad del despliegue.
             }
         }
 ```
+![Staging 02](https://github.com/silviaalejandra/todo-list-aws/wiki/images/stagingDeploy02.jpg)
 ![Prod 01](https://github.com/silviaalejandra/todo-list-aws/wiki/images/prodDeploy01.jpg)
+
+Para mantener la lógica, se saltaron las pruebas en el despliegue a producción.
+```
+stage('Test'){
+        when {
+                expression { params.ENVIRONMENT == 'staging' }
+            }
+            steps{
+                echo 'Static program analysis:'
+```
+
+![Staging 03](https://github.com/silviaalejandra/todo-list-aws/wiki/images/stagingDeploy03.jpg)
+![Staging 04](https://github.com/silviaalejandra/todo-list-aws/wiki/images/stagingDeploy04.jpg)
+![Staging 05](https://github.com/silviaalejandra/todo-list-aws/wiki/images/stagingDeploy05.jpg)
