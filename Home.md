@@ -21,3 +21,6 @@ Ejecucion del deploy sobre AWS desde línea de comandos de forma manual.
 
 [Deploy stanging sobre AWS](https://github.com/silviaalejandra/todo-list-aws/wiki/DeployStage/)
 Ejecucion del deploy sobre AWS desde Jenkins. Ambiente Staging.
+
+[Deploy produccion sobre AWS](https://github.com/silviaalejandra/todo-list-aws/wiki/DeployStage/)
+Ejecucion del deploy sobre AWS desde Jenkins. Ambiente Produccion.
