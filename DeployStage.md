@@ -1,5 +1,8 @@
 # Deploy Stage
 
+> La salida de las pruebas se encuentra en el fichero 
+> [log/stagingPipeline.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/stagingPipeline.log)
+
 ## Creacion pipeline
 Para el deploy de Stage se creó un job basando en el Jenkinsfile del repositorio de proyecto ubicado en /pipelines/PIPELINE-FULL-STAGING.
 

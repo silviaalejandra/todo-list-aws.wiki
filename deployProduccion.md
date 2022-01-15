@@ -1,5 +1,9 @@
 # Deploy Producción
 
+> La salida de las pruebas se encuentra en el fichero 
+> [log/productionPipeline.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/productionPipeline.log)
+
+
 ## Creacion pipeline
 Para el deploy de Producción se utilizó el job mergeado para stage.
 Solo ejecuta en rama master para seguridad del despliegue.

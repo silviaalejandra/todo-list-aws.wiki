@@ -24,3 +24,6 @@ Ejecucion del deploy sobre AWS desde Jenkins. Ambiente Staging.
 
 [Deploy produccion sobre AWS](https://github.com/silviaalejandra/todo-list-aws/wiki/deployProduccion/)
 Ejecucion del deploy sobre AWS desde Jenkins. Ambiente Produccion.
+
+[Deploy full CD sobre AWS](https://github.com/silviaalejandra/todo-list-aws/wiki/deployFull/)
+Ejecucion del deploy sobre AWS desde Jenkins. Un único pipeline para la ejecucion en stage y prod.

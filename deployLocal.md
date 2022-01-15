@@ -1,5 +1,9 @@
 # Deploy Local
 
+> La salida de las pruebas se encuentra en el fichero 
+> [log/buildLocal.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/buildLocal.log)
+> [log/salidaBuildLocal.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/salidaBuildLocal.log)
+
 ## Deploy Local
 La compilacion y el deploy se llevaron adelante por línea de comando desde una instancia de Cloud9 desplegada asociada al EC2.
 Se utilizó el repositorio https://github.com/silviaalejandra/todo-list-aws en la rama feature
