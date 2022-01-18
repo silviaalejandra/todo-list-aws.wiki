@@ -5,10 +5,10 @@
 
 ## Modificaciones en casos de prueba - control de tablas
 
-Se tomó como decicion técnica pasar de las ejecuciones las funciones relacionadas con la base de datos ya que se crea una instancia para las pruebas y se elimina luego de cada ejecucion de prueba.
-Para ello se aplicarion las siguientes modificaciones en el código src/todoList.py incluyendo la sentencia # pragma: no cover que permite saltar la línea o bloque, dependiendo dónde se ubique
+Se tomó como decisión técnica pasar de las ejecuciones las funciones relacionadas con la base de datos ya que se crea una instancia para las pruebas y se elimina luego de cada ejecución de prueba.
+Para ello se aplicaron las siguientes modificaciones en el código src/todoList.py incluyendo la sentencia # pragma: no cover que permite saltar la línea o bloque, dependiendo dónde se ubique
 
-Saltar todo el bloque de funcion get_table
+Saltar todo el bloque de función get_table
 ```
 def get_table(dynamodb=None):   # pragma: no cover
     if not dynamodb:
@@ -24,7 +24,7 @@ def get_table(dynamodb=None):   # pragma: no cover
     return table
 ```
 
-Saltar la covertura sobre la validacion del estado de la tabla
+Saltar la cobertura sobre la validación del estado de la tabla
 ```
 # Wait until the table exists.
 table.meta.client.get_waiter('table_exists').wait(TableName=tableName)
@@ -34,7 +34,7 @@ if (table.table_status != 'ACTIVE'):
 
 ## Modificaciones en casos de prueba - control funcion put_item
 
-Se actualizó en el archivo /test/unit/TestToDo.py el valor "" por None para forzar el error en la funcion test_update_toto_error. La funcion put_item falla cuando no se envían datos. Un dato vacío lo considera para hacer la carga de un registro, por ello se optó por mandar uno nulo.
+Se actualizó en el archivo /test/unit/TestToDo.py el valor "" por None para forzar el error en la función test_update_todo_error. La función put_item falla cuando no se envían datos. Un dato vacío lo considera para hacer la carga de un registro, por ello se optó por mandar uno nulo.
 ```
 def test_update_todo_error(self):
     print ('---------------------')
