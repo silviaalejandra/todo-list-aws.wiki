@@ -30,3 +30,9 @@ Ejecucion del deploy sobre AWS desde Jenkins. Un único pipeline para la ejecuci
 
 [Incremento de cobertura - Test Unitario](https://github.com/silviaalejandra/todo-list-aws/wiki/Coverage/)
 Modificaciones realizadas para el incremento de % de cobertura de test Unitarios.
+
+[Creación de función Translate](https://github.com/silviaalejandra/todo-list-aws/wiki/translateCreate/)
+Creacion de la función para traduccion de una entrada en ToDoList al idioma seleccionado identificando de forma automática el idioma origen.
+
+[Deploy de función Translate](https://github.com/silviaalejandra/todo-list-aws/wiki/deployStageTranslate/)
+Deploy y publicaicon de la función Translate.
