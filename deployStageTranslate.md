@@ -1,11 +1,8 @@
 # Deploy de la función Translate
 
-## Inclusion en test unitario y estático
+## Inclusion de informes en test estático
 
-Se modificó el archivo /pipelines/PIPELINE-FULL-staging/unit_test.sh y se modificó la línea siguiente, incluyendo en los test el archivo translate.py
-```
-coverage run --include=src/todoList.py,src/translate.py  test/unit/TestToDo.py
-```
+Se modificó el archivo /test/unit/TestToDo.py incluyendo los nuevos casos por las funciones de Translate.
 
 A su vez se incluyeron los informes de test estático con el [Plugin Warning Next Generation](https://www.jenkins.io/doc/pipeline/steps/warnings-ng/) en jenkins. Para ello se realizaron cambios en el script /pipelines/PIPELINE-FULL-staging/static_test.sh generando los archivos de salida de flake8 y bandit para ser publicados en jenkins.
 ```
@@ -28,7 +25,7 @@ bandit -r src/*.py -f custom -o bandit.out --msg-template "{relpath}:{line}: [{t
 
 ## Publicacion funcion lambda
 
-Para publicar la funcion lambda se realizaron modificaciones en el archivo template.yaml indicando propiedades y origen
+Para publicar la funcion lambda se realizaron modificaciones en el archivo template.yaml indicando propiedades y origen y se generó el fichero translate.py
 ```
 TranslateTodoFunction:
     Type: AWS::Serverless::Function 
@@ -44,4 +41,28 @@ TranslateTodoFunction:
             Path: /todos/{id}/{language}
             Method: get
 ```
+
+```
+import json
+import logging
+import todoList
+
+def translate(event, context):
+    logging.info('inicio traducciones --------------------')
+    logging.info(event)
+    if 'id' not in event['pathParameters'] or 'language' not in event['pathParameters']:
+        logging.error("Validation Failed")
+        raise Exception("Couldn't translate the todo item.")
+
+    result = todoList.translate_item(
+        event['pathParameters']['id'], event['pathParameters']['language'] 
+    )
+    # create a response
+    logging.info('resultado de la salida')
+    logging.info(result)
+
+    # return response
+    return result
+```
+
 

@@ -36,3 +36,9 @@ Creacion de la función para traduccion de una entrada en ToDoList al idioma sel
 
 [Deploy de función Translate](https://github.com/silviaalejandra/todo-list-aws/wiki/deployStageTranslate/)
 Deploy y publicaicon de la función Translate.
+
+[Test unitario y de integracion - Función Translate](https://github.com/silviaalejandra/todo-list-aws/wiki/testTranslate/)
+Inclusión de casos de prueba para la función Translate.
+
+[Despliegue final](https://github.com/silviaalejandra/todo-list-aws/wiki/deployFinal/)
+Despliegue final incluyendo la funcion Translate, sus casos de prueba y el incremento en la cobertura.

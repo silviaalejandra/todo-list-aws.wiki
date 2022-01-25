@@ -71,3 +71,27 @@ def test_update_todo_error(self):
 ```
 
 ![Coverage 01](https://github.com/silviaalejandra/todo-list-aws/wiki/images/Coverage01.jpg)
+
+## Modificaciones en casos de prueba - salida de error get_todo y put_todo
+
+Se actualizó en el archivo /test/unit/TestToDo.py el objeto tabla dynamodb por uno incorrecto para forzar el error en las funciones test_get_todo_error y test_put_todo_error. La función falla con un error botocore.exceptions.ClientError por problemas en el recurso que no puede generar.
+```
+   def test_get_todo_error(self):
+        print ('---------------------')
+        print ('Start: test_get_todo_error')
+        # Testing file functions
+        from src.todoList import get_item
+       
+        dynamodb = boto3.resource('dynamodb', region_name='us-west-1')
+        self.assertRaises(TypeError, get_item(None, dynamodb))
+```
+```
+def test_put_todo_error(self):
+        print ('---------------------')
+        print ('Start: test_put_todo_error')
+        # Testing file functions
+        from src.todoList import put_item
+       
+        dynamodb = boto3.resource('dynamodb', region_name='us-west-1')
+        self.assertRaises(Exception, put_item(None, dynamodb))
+```
