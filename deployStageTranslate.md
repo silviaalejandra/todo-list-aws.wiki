@@ -65,4 +65,9 @@ def translate(event, context):
     return result
 ```
 
+## Pruebas finales estáticas del código
 
+Con el despliegue en staging se ejecutaron en el pipeline las pruebas de calidad y se aplicaron mejoras al código hasta superar todos los warning
+
+![lastDeploy 09](https://github.com/silviaalejandra/todo-list-aws/wiki/images/lastDeployManual03.png)
+![lastDeploy 10](https://github.com/silviaalejandra/todo-list-aws/wiki/images/lastDeployManual02.png)

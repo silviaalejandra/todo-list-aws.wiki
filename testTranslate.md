@@ -4,7 +4,7 @@
 
 Se incluyeron las pruebas unitarias del script translate.py modificando el archivo /test/unit/TestToDo.py
 
-** Getters
+**Getters**
 ```
 def test_get_translate(self):
         print ('---------------------')
@@ -27,7 +27,7 @@ def test_get_translate(self):
         self.assertIsNotNone(result)
         print ('End: test_get comprehend')
 ```
-** Funciones
+**Funciones**
 ```
 def test_get_languaje(self):
         print ('---------------------')
@@ -212,6 +212,8 @@ Se incluyó una prueba de traduccion dentro de los test integrales modificando e
 >
 > [logs/lastDeployStaging.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/lastDeployStaging.log)
 
+
+
 ```
 Starting - integration test Translate TODO
 Response Add Todo: {'statusCode': 200, 'body': '{"id": "c4c88a6a-7a65-11ec-8725-b22f520568f9", "text": "Integration text example - TRADUCIR", "checked": false, "createdAt": "1642733805.3403575", "updatedAt": "1642733805.3403575"}'}
@@ -219,3 +221,6 @@ ID todo:c4c88a6a-7a65-11ec-8725-b22f520568f9
 Response Translate Todo: {'id': 'c4c88a6a-7a65-11ec-8725-b22f520568f9', 'text': 'Esempio di testo di integrazione - TRANSL', 'checked': False}
 End - integration test Translate TODO
 ```
+
+**Cobertura de codigo**
+![lastDeploy 08](https://github.com/silviaalejandra/todo-list-aws/wiki/images/lastDeployManual01.png)
