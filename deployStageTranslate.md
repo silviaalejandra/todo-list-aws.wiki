@@ -27,12 +27,12 @@ bandit -r src/*.py -f custom -o bandit.out --msg-template "{relpath}:{line}: [{t
 
 Para publicar la funcion lambda se realizaron modificaciones en el archivo template.yaml indicando propiedades y origen y se generó el fichero translate.py
 ```
-TranslateTodoFunction:
+  TranslateTodoFunction:
     Type: AWS::Serverless::Function 
     Properties:
       CodeUri: src/
       Role: !Sub "arn:aws:iam::${AWS::AccountId}:role/LabRole"
-      Handler: translate.lambda_handler
+      Handler: translate.translate
       Runtime: python3.7
       Events:
         Create:

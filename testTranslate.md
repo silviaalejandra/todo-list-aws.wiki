@@ -4,7 +4,7 @@
 
 Se incluyeron las pruebas unitarias del script translate.py modificando el archivo /test/unit/TestToDo.py
 
-**Getters
+** Getters
 ```
 def test_get_translate(self):
         print ('---------------------')
@@ -27,7 +27,7 @@ def test_get_translate(self):
         self.assertIsNotNone(result)
         print ('End: test_get comprehend')
 ```
-**Funciones
+** Funciones
 ```
 def test_get_languaje(self):
         print ('---------------------')
@@ -204,9 +204,12 @@ Se incluyó una prueba de traduccion dentro de los test integrales modificando e
     #----------------------------------------------------------------
 ```
 
-> La salida de las pruebas se encuentra en el fichero  
+> La salida de las pruebas se encuentra en el fichero  de ejecucion #69
 >
 > [logs/translateIntegrationTest.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/translateIntegrationTest.log)
+>
+> Y de ejecucion #
+> [logs/lastDeployStaging.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/lastDeployStaging.log)
 
 ```
 Starting - integration test Translate TODO
