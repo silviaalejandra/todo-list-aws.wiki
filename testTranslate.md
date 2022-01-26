@@ -206,10 +206,11 @@ Se incluyó una prueba de traduccion dentro de los test integrales modificando e
 
 > La salida de las pruebas se encuentra en el fichero  de ejecucion #69
 >
-> [logs/translateIntegrationTest.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/translateIntegrationTest.log)
+> [logs/translateIntegrationTest.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/translateIntegrationTest.log)
 >
-> Y de ejecucion #
-> [logs/lastDeployStaging.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/lastDeployStaging.log)
+> Y de ejecucion #104
+>
+> [logs/lastDeployStaging.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/lastDeployStaging.log)
 
 ```
 Starting - integration test Translate TODO

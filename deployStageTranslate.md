@@ -15,9 +15,9 @@ bandit -r src/*.py -f custom -o bandit.out --msg-template "{relpath}:{line}: [{t
 
 > La salida de las pruebas con error se encuentra en los ficheros
 
-> Ejecucion con errores #65 [logs/deployTranslate65.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/deployTranslate65.log)
+> Ejecucion con errores #65 [logs/deployTranslate65.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/deployTranslate65.log)
 
-> Ejecucion sin errores #66 [logs/deployTranslate66.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/deployTranslate66.log)
+> Ejecucion sin errores #66 [logs/deployTranslate66.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/deployTranslate66.log)
 
 ![deploytranslate 02](https://github.com/silviaalejandra/todo-list-aws/wiki/images/deploytranslate02.jpg)
 ![deploytranslate 03](https://github.com/silviaalejandra/todo-list-aws/wiki/images/deploytranslate03.jpg)

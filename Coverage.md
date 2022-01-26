@@ -1,7 +1,7 @@
 # Incremento cobertura de test Unitarios
 
 > La salida de las pruebas se encuentra en el fichero 
-> [log/stagingPipelineCoverage.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/stagingPipelineCoverage.log) para la ejecucion en staging.
+> [log/stagingPipelineCoverage.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/stagingPipelineCoverage.log) para la ejecucion en staging.
 
 ## Modificaciones en casos de prueba - control de tablas
 

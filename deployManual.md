@@ -1,8 +1,8 @@
 # Deploy manual
 
 > La salida de las pruebas se encuentra en el fichero 
-> [log/deployManual.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/deployManual.log)
-> [log/controlDeployManual.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/controlDeployManual.log)
+> [log/deployManual.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/deployManual.log)
+> [log/controlDeployManual.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/controlDeployManual.log)
 
 #### Deploy desde línea de comando en AWS
 El primer deploy se llevó adelante por línea de comando desde una instancia de Cloud9 desplegada asociada al EC2.

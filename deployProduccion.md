@@ -1,7 +1,7 @@
 # Deploy Producción
 
 > La salida de las pruebas se encuentra en el fichero 
-> [log/productionPipeline.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/productionPipeline.log)
+> [log/productionPipeline.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/productionPipeline.log)
 
 
 ## Creacion pipeline

@@ -1,0 +1,164 @@
+Started by an SCM change
+Obtained pipelines/PIPELINE-FULL-CD/Jenkinsfile from git git@github.com:silviaalejandra/todo-list-aws.git
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Running on Jenkins in /var/lib/jenkins/workspace/PIPELINE-FULL-CD
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Declarative: Checkout SCM)
+[Pipeline] checkout
+Selected Git installation does not exist. Using Default
+The recommended git tool is: NONE
+using credential github
+Cloning the remote Git repository
+Cloning repository git@github.com:silviaalejandra/todo-list-aws.git
+ > git init /var/lib/jenkins/workspace/PIPELINE-FULL-CD # timeout=10
+Fetching upstream changes from git@github.com:silviaalejandra/todo-list-aws.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.17.1'
+using GIT_SSH to set credentials github
+ > git fetch --tags --progress -- git@github.com:silviaalejandra/todo-list-aws.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url git@github.com:silviaalejandra/todo-list-aws.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse origin/develop^{commit} # timeout=10
+Checking out Revision 414f5c43dae4f7ff220b0179513ec6220f58bf9f (origin/develop)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 414f5c43dae4f7ff220b0179513ec6220f58bf9f # timeout=10
+Commit message: "se eliminan seteo de variables innecesarias en staging"
+ > git rev-list --no-walk 7359fa2ce567a8cfed891caf973f983d28d3a090 # timeout=10
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Staging)
+[Pipeline] echo
+Starting staging job
+[Pipeline] build (Building pipeline_deploy_parameter » develop)
+Scheduling project: pipeline_deploy_parameter » develop
+Starting building: pipeline_deploy_parameter » develop #18
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Merge)
+[Pipeline] sh (Merging code to master)
++ set -x
++ git branch -a
+* (HEAD detached at 414f5c4)
+  remotes/origin/develop
+  remotes/origin/feature
+  remotes/origin/featuretest
+  remotes/origin/main
+  remotes/origin/master
++ git checkout -b develop origin/develop
+Switched to a new branch 'develop'
+Branch 'develop' set up to track remote branch 'develop' from 'origin'.
++ git checkout -b master origin/master
+Switched to a new branch 'master'
+Branch 'master' set up to track remote branch 'master' from 'origin'.
++ git merge develop
+Removing logs/translateIntegrationTest.log
+Removing logs/stagingPipelineCoverage.log
+Removing logs/stagingPipeline.log
+Removing logs/silgonza_unir_ptoB2.drawio
+Removing logs/silgonza_unir_ptoB.drawio
+Removing logs/salidaBuildLocal.log
+Removing logs/productionPipeline.log
+Removing logs/lastDeployStaging.log
+Removing logs/lastDeployFullCICD.log
+Removing logs/jenkins.log
+Removing logs/fullCDPipelineAuto.log
+Removing logs/fullCDPipeline.log
+Removing logs/deployTranslate66.log
+Removing logs/deployTranslate65.log
+Removing logs/deployManual.Log
+Removing logs/controlDeployManual.log
+Removing logs/buildLocal.log
+Merge made by the 'recursive' strategy.
+ logs/buildLocal.log                          |   22 -
+ logs/controlDeployManual.log                 |   80 --
+ logs/deployManual.Log                        |  361 ------
+ logs/deployTranslate65.log                   |  359 ------
+ logs/deployTranslate66.log                   |  789 -------------
+ logs/fullCDPipeline.log                      |  109 --
+ logs/fullCDPipelineAuto.log                  |  119 --
+ logs/jenkins.log                             |  696 -----------
+ logs/lastDeployFullCICD.log                  |  108 --
+ logs/lastDeployStaging.log                   | 1631 --------------------------
+ logs/productionPipeline.log                  |  509 --------
+ logs/salidaBuildLocal.log                    |  237 ----
+ logs/silgonza_unir_ptoB.drawio               |  204 ----
+ logs/silgonza_unir_ptoB2.drawio              |  263 -----
+ logs/stagingPipeline.log                     |  871 --------------
+ logs/stagingPipelineCoverage.log             |  761 ------------
+ logs/translateIntegrationTest.log            |  841 -------------
+ pipelines/PIPELINE-FULL-staging/unit_test.sh |    2 -
+ test/unit/TestToDo.py                        |   13 +-
+ 19 files changed, 10 insertions(+), 7965 deletions(-)
+ delete mode 100644 logs/buildLocal.log
+ delete mode 100644 logs/controlDeployManual.log
+ delete mode 100644 logs/deployManual.Log
+ delete mode 100644 logs/deployTranslate65.log
+ delete mode 100644 logs/deployTranslate66.log
+ delete mode 100644 logs/fullCDPipeline.log
+ delete mode 100644 logs/fullCDPipelineAuto.log
+ delete mode 100644 logs/jenkins.log
+ delete mode 100644 logs/lastDeployFullCICD.log
+ delete mode 100644 logs/lastDeployStaging.log
+ delete mode 100644 logs/productionPipeline.log
+ delete mode 100644 logs/salidaBuildLocal.log
+ delete mode 100644 logs/silgonza_unir_ptoB.drawio
+ delete mode 100644 logs/silgonza_unir_ptoB2.drawio
+ delete mode 100644 logs/stagingPipeline.log
+ delete mode 100644 logs/stagingPipelineCoverage.log
+ delete mode 100644 logs/translateIntegrationTest.log
+[Pipeline] sshagent
+[ssh-agent] Using credentials silviaalejandra (github)
+[ssh-agent] Looking for ssh-agent implementation...
+[ssh-agent]   Exec ssh-agent (binary ssh-agent on a remote machine)
+$ ssh-agent
+SSH_AUTH_SOCK=/tmp/ssh-5JEfTz4yy0Qb/agent.18086
+SSH_AGENT_PID=18089
+Running ssh-add (command line suppressed)
+Identity added: /var/lib/jenkins/workspace/PIPELINE-FULL-CD@tmp/private_key_8150240715683575282.key (silviaalejandra@gmail.com)
+[ssh-agent] Started.
+[Pipeline] {
+[Pipeline] sh
++ git push origin master
+To github.com:silviaalejandra/todo-list-aws.git
+   6e8cd4b..9f8c725  master -> master
+[Pipeline] }
+$ ssh-agent -k
+unset SSH_AUTH_SOCK;
+unset SSH_AGENT_PID;
+echo Agent pid 18089 killed;
+[ssh-agent] Stopped.
+[Pipeline] // sshagent
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Production)
+[Pipeline] echo
+Starting production job
+[Pipeline] build (Building pipeline_deploy_parameter » master) (hide)
+Scheduling project: pipeline_deploy_parameter » master
+Starting building: pipeline_deploy_parameter » master #13
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Declarative: Post Actions)
+[Pipeline] echo
+Clean env: delete dir
+[Pipeline] cleanWs
+[WS-CLEANUP] Deleting project workspace...
+[WS-CLEANUP] Deferred wipeout is used...
+[WS-CLEANUP] done
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+Finished: SUCCESS

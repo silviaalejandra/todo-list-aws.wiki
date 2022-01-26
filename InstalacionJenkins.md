@@ -3,7 +3,7 @@
 ## Jenkins
 
 > El log de la aplicacion desde su instalación está en 
-> [log/jenkins.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/jenkins.log)
+> [log/jenkins.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/jenkins.log)
 
 Se ejecuta la instalacion de Jenkins en base a la documentación presentada. Esto instala la version estable última disponible de la herramienta obtenida del [repositorio oficial](https://www.jenkins.io/doc/book/installing/linux/)
 

@@ -1,7 +1,7 @@
 # Deploy Stage y Producción full CD
 
 > La salida de las pruebas se encuentra en el fichero 
-> [log/fullCDPipelineAuto.log](https://github.com/silviaalejandra/todo-list-aws/blob/master/logs/fullCDPipelineAuto.log) para la ejecucion automatica.
+> [log/fullCDPipelineAuto.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/fullCDPipelineAuto.log) para la ejecucion automatica.
 
 ## Creacion pipeline
 
