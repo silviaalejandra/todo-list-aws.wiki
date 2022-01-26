@@ -95,3 +95,5 @@ def test_put_todo_error(self):
         dynamodb = boto3.resource('dynamodb', region_name='us-west-1')
         self.assertRaises(Exception, put_item(None, dynamodb))
 ```
+
+![Coverage 02](https://github.com/silviaalejandra/todo-list-aws/wiki/images/lastDeployManual01.png)
