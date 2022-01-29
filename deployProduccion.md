@@ -5,8 +5,8 @@
 
 
 ## Creacion pipeline
-Para el deploy de Producción se utilizó el job mergeado para stage.
-Solo ejecuta en rama master para seguridad del despliegue.
+Para el deploy de Producción se utilizó el job multibranch creado en el paso de [Deploy a Staging](https://github.com/silviaalejandra/todo-list-aws/wiki/DeployStage/).
+Se utilizó una validación configurada en el pipeline para que solo sea posible desplegar a produccion si la rama es master.
 ```
  stage('controlenvironment'){
         when {
@@ -26,7 +26,7 @@ Solo ejecuta en rama master para seguridad del despliegue.
 ![Staging 02](https://github.com/silviaalejandra/todo-list-aws/wiki/images/stagingDeploy02.jpg)
 ![Prod 01](https://github.com/silviaalejandra/todo-list-aws/wiki/images/prodDeploy01.jpg)
 
-Para mantener la lógica, se saltaron las pruebas en el despliegue a producción.
+Para mantener la lógica, se saltaron las pruebas unitarias en el despliegue a producción.
 ```
 stage('Test'){
         when {

@@ -26,7 +26,7 @@ stage('Staging'){
 ```
 
 A diferencia de los pipelines anteriores, la solución del presente pipeline requiere de una conexion SSH con GitHub.
-Se crearon los juegos de llaves y se generó la entrada en el vaúl de Jenkins para el uso.
+Se crearon los juegos de llaves y se generó la entrada en el baúl de Jenkins para el uso.
 ![Claves 01](https://github.com/silviaalejandra/todo-list-aws/wiki/images/fullDeploy01.jpg)
 
 #### Ejecución automática

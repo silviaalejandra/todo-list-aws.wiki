@@ -6,7 +6,7 @@
 
 ## Deploy Local
 La compilacion y el deploy se llevaron adelante por línea de comando desde una instancia de Cloud9 desplegada asociada al EC2.
-Se utilizó el repositorio https://github.com/silviaalejandra/todo-list-aws en la rama feature
+Se utilizó el repositorio https://github.com/silviaalejandra/todo-list-aws creandi una rama "feature" sobre la cual se fueron commiteando los cambios necesarios.
 
 #### DynamoDB
 Para el despliegue local se requirió de la instalacion de una base DynamoDB local. Se utilizó la version dockerizada oficial

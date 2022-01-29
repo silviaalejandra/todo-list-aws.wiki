@@ -2,7 +2,7 @@
 
 ## Inclusion de informes en test estático
 
-Se modificó el archivo /test/unit/TestToDo.py incluyendo los nuevos casos por las funciones de Translate.
+Se modificó el archivo /test/unit/TestToDo.py incluyendo los [nuevos casos por las funciones de Translate](https://github.com/silviaalejandra/todo-list-aws/wiki/testTranslate/).
 
 A su vez se incluyeron los informes de test estático con el [Plugin Warning Next Generation](https://www.jenkins.io/doc/pipeline/steps/warnings-ng/) en jenkins. Para ello se realizaron cambios en el script /pipelines/PIPELINE-FULL-staging/static_test.sh generando los archivos de salida de flake8 y bandit para ser publicados en jenkins.
 ```

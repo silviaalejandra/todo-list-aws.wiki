@@ -2,7 +2,7 @@
 
 ## Test unitario
 
-Se incluyeron las pruebas unitarias del script translate.py modificando el archivo /test/unit/TestToDo.py
+Se incluyeron las pruebas unitarias de la funcion Translate modificando el archivo /test/unit/TestToDo.py. El foco de pruebas fueron todas las porciones de código de soporte incluidas en el fichero todoList.py
 
 **Getters**
 ```
@@ -224,3 +224,11 @@ End - integration test Translate TODO
 
 **Cobertura de codigo**
 ![lastDeploy 08](https://github.com/silviaalejandra/todo-list-aws/wiki/images/lastDeployManual01.png)
+
+
+-----------------
+> **Nota**
+>
+> Al momento de la entrega no se ha podido superar el inconveniente de las pruebas unitarias que invocan las funciones Comprehend.detect_dominant_language y Translate.translate_text.
+> No se han podido pasar de forma correcta los permisos del rol labRole para ejecutarlas.
+> Sin embargo las pruebas integrales en el pipeline y las realizadas luego desde una consola indican que la funcion translate traduce sin problema alguno.

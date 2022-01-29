@@ -15,7 +15,7 @@ source_language = comprehend.detect_dominant_language(
             Text=item['text']
         )
 ```
-Esta función retorna un set de lenguajes detectados en la cadena de testo y un score de cada uno de ellos.
+Esta función retorna un set de lenguajes detectados en la cadena de texto y un score de cada uno de ellos.
 Por ejemplo para la cadena "Learn Serverless test 2" la función retorna dos lenguajes posibles: de y en
 ```
 {'Languages': [{'LanguageCode': 'de', 'Score': 0.15776684880256653}, {'LanguageCode': 'en', 'Score': 0.3843933343887329}], 'ResponseMetadata': {'RequestId': '13a752ad-b96b-41e9-8c63-f784786416a2', 'HTTPStatusCode': 200, 'HTTPHeaders': {'x-amzn-requestid': '13a752ad-b96b-41e9-8c63-f784786416a2', 'content-type': 'application/x-amz-json-1.1', 'content-length': '114', 'date': 'Thu, 20 Jan 2022 23:24:00 GMT'}, 'RetryAttempts': 0}}
@@ -23,6 +23,14 @@ Por ejemplo para la cadena "Learn Serverless test 2" la función retorna dos len
 
 **02-Traducción**
 Se obtiene el lenguaje de mayor score y se lo coloca en la variable thelangcode para servir de input a la función de translate.translate_text
+```
+order_languaje = sorted(
+                source_language['Languages'],
+                key=lambda k: k['Score'],
+                reverse=True)
+# Obtengo el primero de la lista ordenada
+thelangcode = order_languaje[0]['LanguageCode']
+```
 ```
 result = translate.translate_text(
                     Text=item['text'],
@@ -38,6 +46,22 @@ Y se obtiene como resultado la traduccion de la cadena, para el ejemplo el lengu
 
 Finalizadas las pruebas se movieron las porciones de código al fichero /src/todoList como funciones específicas
 ```
+def get_comprehend(comprehend=None):
+    if not comprehend:
+        comprehend = boto3.client(service_name='comprehend')
+        # print('Instanciado--------------')
+    logger.info(comprehend)
+    return comprehend
+
+
+def get_translate(translate=None):
+    if not translate:
+        translate = boto3.client(service_name='translate')
+        # print('Instanciado--------------')
+    logger.info(translate)
+    return translate
+
+    
 def get_item_languaje(text, comprehend=None):
     comprehend = get_comprehend(comprehend)
     logger.info(comprehend)
