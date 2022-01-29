@@ -1,7 +1,7 @@
 # Deploy manual
 
 > La salida de las pruebas se encuentra en el fichero 
-> [log/deployManual.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/deployManual.log)
+> [log/deployManual.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/deployManual.Log)
 > [log/controlDeployManual.log](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/controlDeployManual.log)
 
 #### Deploy desde línea de comando en AWS
