@@ -90,7 +90,7 @@ To github.com:silviaalejandra/todo-list-aws.git
    8c767a2..0f0a235  master -> master
 ```
 
-Luego ejecuta el job de despliegue en Produccion (Job [pipeline_deploy_parameter » master #5(https://github.com/silviaalejandra/todo-list-aws/wiki/logs/fullCICDProd5.log))
+Luego ejecuta el job de despliegue en Produccion (Job [pipeline_deploy_parameter » master #5](https://github.com/silviaalejandra/todo-list-aws/wiki/logs/fullCICDProd5.log))
 
 ![FULLPipe 02](https://github.com/silviaalejandra/todo-list-aws/wiki/images/fullDeploy03.jpg)
 ![FULLPipe 03](https://github.com/silviaalejandra/todo-list-aws/wiki/images/fullDeploy04.jpg)
